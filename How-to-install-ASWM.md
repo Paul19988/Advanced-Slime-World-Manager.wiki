@@ -7,6 +7,6 @@ Installing ASWM is an easy task. First, download the latest version from the Git
   3. Modify your server startup command and at this argument before '-jar'
 
  It should look a little something like this:
- `java -Xmx4092M -Xms4092M -javaagent:slimeworldmanager-classmodifier-2.5.2-SNAPSHOT.jar -jar paper.jar nogui`
+ ```java -Xmx4092M -Xms4092M -javaagent:slimeworldmanager-classmodifier-2.5.2-SNAPSHOT.jar -jar paper.jar nogui```
 
 That's it! Easy, right?
